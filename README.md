@@ -7,7 +7,9 @@ A learning project exploring how satellite remote-sensing data, machine learning
 > **Important:** This is an educational prototype, not a carbon-credit certification, registry, or financial guarantee. The current app uses assumptions for annual growth and a safety buffer. Actual credits depend on the applicable methodology, baseline, additionality, land eligibility, monitoring, permanence, leakage, verification, and programme rules.
 
 ---
-
+# Live Demo
+https://eco-ai-carbon-stock-estimator-5qbzaushwmcrp7ebn7n6km.streamlit.app/
+ 
 ## Contents
 
 - [Project Overview](#project-overview)
